@@ -2,16 +2,16 @@
 class Vulci < Formula
   desc "Reference interpreter for the Vulci programming language"
   homepage "https://github.com/TimVdWalle/vulci-language"
-  version "0.15.0"
+  version "0.16.0"
 
   depends_on :macos
 
   if Hardware::CPU.arm?
-    url "https://github.com/TimVdWalle/vulci-language/releases/download/v0.15.0/vulci-0.15.0-macos-arm64"
-    sha256 "f319bb749363eab4a6544f0a0f237b3cdd34a1412a8856884b9fbca8718c746c"
+    url "https://github.com/TimVdWalle/vulci-language/releases/download/v0.16.0/vulci-0.16.0-macos-arm64"
+    sha256 "eb6996074c5eb992a032c8cb8e562a0e43cc157ad83f8d6441b90d3006a5c181"
   else
-    url "https://github.com/TimVdWalle/vulci-language/releases/download/v0.15.0/vulci-0.15.0-macos-x64"
-    sha256 "69953ae3a9411ce0d5ab02d2eedb7c6f1e138251f62f3dddbb1a64594c85cddc"
+    url "https://github.com/TimVdWalle/vulci-language/releases/download/v0.16.0/vulci-0.16.0-macos-x64"
+    sha256 "9a0b0f10792f964755c7cc1b5f33cd45b42d31b939866dab0ec800311b962ac1"
   end
 
   def install
